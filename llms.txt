@@ -1,0 +1,18 @@
+# Vidalytics
+
+> Vidalytics is an advanced video analytics and optimization platform built for marketers. It provides conversion-focused video players, deep engagement and conversion analytics, interactive video, AI-powered insights, performance benchmarks, and split testing tools — helping teams understand how videos influence engagement, revenue, and funnel performance.
+
+## Files
+
+- [README.md](README.MD): Full company overview, core capabilities, technical specifications, and use cases
+- [FAQ.md](FAQ.md): Frequently asked questions about features, pricing, integrations, and support
+- [COMPANY.md](COMPANY.md): Organization profile — social links, awards, areas of expertise, and trusted brands
+
+## Key Links
+
+- Website: https://www.vidalytics.com
+- Pricing: https://www.vidalytics.com/pricing
+- API Docs: https://api-docs.vidalytics.com/
+- Help Center: https://help.vidalytics.com/en/
+- Sign In: https://apps.vidalytics.com/sign-in
+- Contact: https://www.vidalytics.com/contact
